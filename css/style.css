@@ -1,0 +1,348 @@
+/* Start Glopal Selector  */
+body{
+    font-family: "Inter", sans-serif;
+    background-color: #4e4e4e1c;
+}
+:root{
+    scroll-behavior: smooth;
+    --main-color:#0078FF;
+    --primary-color:#4e4e4ec5;
+    --scroll-padding:100px;
+}
+#services,
+#portfolio,
+#blog ,
+#contact{
+    padding-top: var(--scroll-padding);
+}
+#services h1,
+#portfolio h1,
+#blog h1{
+    font-size: 55px;
+    margin-bottom:8px;
+    font-weight: 800;
+}
+#services header p,
+#portfolio header p,
+#blog header p{
+    position: relative;
+}
+#services header p:after,
+#portfolio header p:after,
+#blog header p::after{
+    content: "";
+    position: absolute;
+    border-bottom: 5px solid var(--main-color);
+    width: 40px;
+    bottom: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+@media screen and (max-width: 576px) {
+  #services h1,
+  #portfolio h1,
+  #blog h1 {
+    font-size: 32px; /* أصغر للهاتف */
+  }
+
+  #services header p::after,
+  #portfolio header p::after,
+  #blog header p::after {
+    width: 25px; /* خط أقصر */
+    bottom: -10px;
+  }
+}
+
+/* End Glopal Selector  */
+
+/* Start NavBar  */
+.navbar .nav-link{
+    position: relative;
+}
+.navbar .nav-link:after{
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 1px;
+    background-color: #fff;
+    transition:  all 0.3s ease-in-out;
+}
+.navbar .nav-link:hover::after{
+    width: 70%;
+}
+.navbar .nav-link.active:after{
+    width: 70%;
+}
+/* End NavBar  */
+/* Start Landing */
+#home{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.695)),url(../images/hero-bg.jpg);
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment:fixed;
+}
+#home div h1{
+    font-size: 72px;
+}
+#home div h1:after{
+    content: "";
+    margin-top: 30px;
+    font-size: 40px;
+    display: block;
+    animation: animation-text 5s infinite alternate ;
+}
+@keyframes animation-text{
+    0%{
+        content: "D|";
+    }
+    5%{
+        content: "De|";
+    }
+    10%{
+        content: "Desi|";
+    }
+    15%{
+        content: "Desin|";
+    }
+    20%{
+        content: "Desine|";
+    }
+    25%{
+        content: "Desiner|";
+    }
+    30%{
+        content: "Desine|";
+    }
+    35%{
+        content: "Desin|";
+    }
+    40%{
+        content: "Desi|";
+    }
+    45%{
+        content: "Des|";
+    }
+    50%{
+        content: "De|";
+    }
+    55%{
+        content: "Dev|";
+    }
+    60%{
+        content: "Deve|";
+    }
+    65%{
+        content: "Devel|";
+    }
+    75%{
+        content: "Develo|";
+    }
+    80%{
+        content: "Develop|";
+    }
+    90%{
+        content: "Develope|";
+    }
+    100%{
+        content: "Developer|";
+    }
+}
+/* End Landing */
+/* Start Section About  */
+#about{
+    padding-top: var(--scroll-padding);
+}
+#about div.container{
+    padding: 70px;
+}
+#about .col-8 ul li{
+    color: var(--primary-color);
+}
+#about .col-8 ul .bg-li-color{
+    background-color: #ab830b80;
+    max-width: 220px;   
+    width: 100%; 
+}
+#about .about-content h2{
+    position: relative;
+    width: fit-content;
+}
+#about .about-content h2:after{
+    content: "";
+    position: absolute;
+    border-bottom: 4px solid var(--main-color);
+    width: 70%;   
+    bottom: -10px;
+    left: 0;
+}
+#about .about-content p{
+    color:var(--primary-color);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    letter-spacing: 1px;
+    line-height: 1.5;
+}
+/* End Section About  */
+/* Start Section Services  */
+#services .row .icon-hover i{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 7px solid var(--main-color);
+
+    transition: all 0.3s ease-in-out ;
+}
+#services .row .icon-hover i:hover{
+    background-color: var(--main-color);
+    color: white;
+    border-color: #92b6e023;
+}
+@media screen and (max-width: 576px){
+    #services .row h2{
+        font-size:20px !important;
+    }
+}
+
+#services footer{
+    background-image: linear-gradient(#0077ff8a),url(../images/counters-bg.jpg);
+    min-height: 60vh;
+    background-attachment: fixed;
+    background-position: center;
+}
+#services footer .row div i{
+    width: 80px;
+    height:80px;
+    border-radius: 50%;
+    border: 7px solid #ffffff;
+}
+/* End Section Services  */
+/* Start Portfolio Section  */
+
+#portfolio .container .card img{
+    transition: 0.5s ease-in-out;
+}
+#portfolio .container .card img:hover{
+    transform: scale(1.2);
+}
+#portfolio .container .card{
+     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+     border-radius: 10px; 
+}
+#portfolio footer{
+    background-image: linear-gradient(#0077ffa3),url(../images/overlay-bg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 60vh;
+    background-attachment: fixed;
+    background-position: center;
+}
+#portfolio footer .portfolio-footer-img{
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+}
+#portfolio footer .carousel-item p{
+    letter-spacing: 2px;
+    line-height: 1.5;
+    font-size: 18px;
+}
+.carousel-indicators [data-bs-target] {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    margin-top: 50px;
+}
+/* End Portfolio Section  */
+/* Start Blog Section  */
+#blog .container .row .circle{
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+}
+#blog .container .row button{
+    position: absolute;
+    bottom: -16px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+#blog .container .row .transition img{
+    transition: 0.3s ease-in-out;
+}
+#blog .container .row .transition img:hover{
+    transform: rotate(2deg) scale(1.2);
+}
+#blog .container .row div.inner-border::after{
+    content: "";
+    position: absolute;
+    border-bottom: 1px solid #777;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+}
+#blog .container .row div.inner-border p{
+    font-size: 15px;
+    color: #777;
+}
+#blog .container .row div h6,
+#blog .container .row div.inner-border h4{
+    transition: 0.2s ease-in-out;
+}
+#blog .container .row div h6:hover,
+#blog .container .row div.inner-border h4:hover{
+    color: var(--main-color) !important;
+    cursor: pointer;
+}
+/* End Blog Section  */
+/* Start Contact Section  */
+#contact{
+    background-image: linear-gradient(#0077ffc7),url(../images/overlay-bg.jpg);
+}
+#contact .row div > h2{
+    position: relative;
+    width: fit-content;
+}
+#contact .row div > h2:after{
+    content: "";
+    position: absolute;
+    border-bottom: 4px solid var(--main-color);
+    width: 60%;   
+    bottom: -10px;
+    left: 0;
+}
+#contact .row input::placeholder,
+#contact .row textarea::placeholder{
+    font-size: 13px; 
+}
+#contact .row textarea{
+    height: 130px;
+}
+#contact .row .social-icons i{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 2px solid var(--main-color);
+    transition: all 0.4s ease-in-out;
+}
+@media screen and (max-width: 576px){
+    #contact .row .social-icons i{
+        width: 30px;
+       height: 30px;
+    }
+}
+#contact .row .social-icons i:hover{
+    color: white;
+    background-color: var(--main-color);
+}
+/* End Contact Section  */
+/* Start Footer  */
+#footer{
+    min-height: 100px;
+    background-color: #0062d3;
+}
+#footer h6 span{
+    font-weight: 600;
+}
+/* End Footer  */
